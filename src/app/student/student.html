@@ -1,0 +1,86 @@
+<!-- <p>student works!</p> -->
+ <nav class="navbar navbar-light bg-dark">
+
+    <div class="container-fluid">
+        <h2 class="text-light primary py-3">STUDENT MANAGEMENT SYSTEM</h2>
+        <div class="d-flex">
+            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal" (click)="add()">Add student</button>&nbsp;
+            <button class="btn btn-warning" routerLink="/login">Logout</button>
+        </div>
+    </div> 
+</nav>
+
+<!-- -----table----- -->
+ <table class="table mt-4">
+    <thead>
+        <tr>
+            <th scope="col">S.Id</th>
+            <th scope="col">Name</th>
+            <th scope="col">Email</th>
+            <th scope="col">Mobile</th>
+            <th scope="col">City</th>
+            <th scope="col">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let data of allstudentdata;">
+            <td>{{data.id}}</td>
+            <td>{{data.name}}</td>
+            <td>{{data.email}}</td>
+            <td>{{data.mobile}}</td>
+            <td>{{data.city}}</td>
+            <td>
+                <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#exampleModal" (click)="edit(data)">Edit</button>&nbsp;
+                <button class="btn btn-danger" (click)="deletestudent(data)">Delete</button>
+            </td>
+        </tr>
+    </tbody>
+ </table>
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color:blue">
+        <h1 class="modal-title fs-5" style="color:aliceblue;font-size:26px; margin-left:62px; font-weight:620;" id="exampleModalLabel">Student Management System</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        
+        <form [formGroup]="formvalue">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Name</label>
+                <input type="name" formControlName="name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter your Name">
+                <small *ngIf="formvalue.get('name')?.invalid && formvalue.get('name')?.touched" class="text-danger">*Name is required</small>
+            </div>
+            <!-- <br> -->
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Email</label>
+                <input type="email" formControlName="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter your email">
+                <small *ngIf="formvalue.get('email')?.invalid && formvalue.get('email')?.touched" class="text-danger">*Email is required</small>
+            </div>
+            <!-- <br> -->
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Mobile</label>
+                <input type="number" formControlName="mobile" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter Mobile">
+                <small *ngIf="formvalue.get('mobile')?.invalid && formvalue.get('mobile')?.touched" class="text-danger">*Mobile is required</small>
+            </div>
+            <!-- <br>  -->
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">City</label>
+                <input type="name" formControlName="city" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter City">
+                <small *ngIf="formvalue.get('city')?.invalid && formvalue.get('city')?.touched" class="text-danger">*City is required</small>
+            </div>
+        </form>
+
+      </div>
+      <div class="modal-footer" style="background-color: blue;">
+        <button type="button" class="btn btn-warning" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-success" *ngIf="showadd" (click)="addstudent()" [disabled]="formvalue.invalid">Add</button>
+        <button type="button" class="btn btn-success" *ngIf="showupdate" (click)="update()" [disabled]="formvalue.invalid">Update</button>
+      </div>
+    </div>
+  </div>
+</div>

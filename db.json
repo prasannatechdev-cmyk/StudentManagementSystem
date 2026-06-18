@@ -1,0 +1,71 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "name": "prasanna",
+      "email": "prasanna@gmail.com",
+      "mobile": 8977720778,
+      "city": "hyderabad"
+    },
+    {
+      "id": 2,
+      "name": "shaganti",
+      "email": "shagantispr@gmail.com",
+      "mobile": 9999999999,
+      "city": "delhi"
+    },
+    {
+      "id": 3,
+      "name": "shagantiprasanna",
+      "email": "shagantiprasanna@gmail.com",
+      "mobile": 7777777777,
+      "city": "mumbai"
+    },
+    {
+      "id": 4,
+      "name": "prasanna",
+      "email": "spr@gmail.com",
+      "mobile": 1234567891,
+      "city": "hyd"
+    },
+    {
+      "id": 5,
+      "name": "shagantiprasanna",
+      "email": "shagantiprasanna@gmail.com",
+      "mobile": 1234,
+      "city": "hyd"
+    },
+    {
+      "id": "3c09",
+      "name": "shagantiprasanna@gmail.com",
+      "email": "shagantiprasanna@gmail.com",
+      "mobile": 1234,
+      "city": "shagantiprasanna@gmail.com"
+    }
+  ],
+  "signup": [
+    {
+      "id": "1082",
+      "name": "sprasanna",
+      "email": "sprasanna@gmail.com",
+      "mobile": 8977720778,
+      "password": "20778"
+    },
+    {
+      "id": "0faa",
+      "name": "Shaganti Prasanna",
+      "email": "shagantiprasanna@gmail.com",
+      "mobile": 1234,
+      "password": "1234"
+    },
+    {
+      "id": "3088",
+      "name": "Shaganti Prasanna",
+      "email": "shagantiprasanna@gmail.com",
+      "mobile": 1234,
+      "password": "1234"
+    }
+  ],
+  "comments": [],
+  "profiles": []
+}
